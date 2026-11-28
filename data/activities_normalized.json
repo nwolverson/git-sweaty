@@ -53090,5 +53090,44 @@
     "start_date_local": "2026-11-27T12:55:47Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 4910.2,
+    "elevation_gain": 7.0,
+    "id": "21153186726",
+    "moving_time": 1032.0,
+    "name": "EAC Mcdonald handicap 5k",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-28T10:40:12Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 7290.6,
+    "elevation_gain": 114.0,
+    "id": "21153187730",
+    "moving_time": 2210.0,
+    "name": "Morning Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-28T09:26:22Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 8334.5,
+    "elevation_gain": 60.0,
+    "id": "21153187980",
+    "moving_time": 2628.0,
+    "name": "Lunch Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-28T11:25:30Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
