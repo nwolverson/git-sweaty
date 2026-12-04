@@ -53207,5 +53207,31 @@
     "start_date_local": "2026-12-03T12:34:23Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-03",
+    "distance": 22159.2,
+    "elevation_gain": 155.0,
+    "id": "21218730821",
+    "moving_time": 6129.0,
+    "name": "Tempo Thursday (atmospheric edition) - 5k (1k) 4k",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-03T18:33:01Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 10867.3,
+    "elevation_gain": 52.0,
+    "id": "21226283383",
+    "moving_time": 3415.0,
+    "name": "Lunch Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-04T12:51:25Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
