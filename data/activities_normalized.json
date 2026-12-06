@@ -53311,5 +53311,18 @@
     "start_date_local": "2026-12-05T15:17:36Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 27322.1,
+    "elevation_gain": 265.0,
+    "id": "21253706922",
+    "moving_time": 9042.0,
+    "name": "Recovery Long Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-06T16:06:57Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
