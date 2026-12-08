@@ -53324,5 +53324,31 @@
     "start_date_local": "2026-12-06T16:06:57Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-07",
+    "distance": 10836.5,
+    "elevation_gain": 44.0,
+    "id": "21261927275",
+    "moving_time": 3567.0,
+    "name": "Morning Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-07T07:52:54Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-07",
+    "distance": 12125.2,
+    "elevation_gain": 386.0,
+    "id": "21261927394",
+    "moving_time": 4298.0,
+    "name": "Easy AS, heavy legs",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-07T13:11:24Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
