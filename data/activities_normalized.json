@@ -53415,5 +53415,18 @@
     "start_date_local": "2026-12-09T13:44:19Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 12348.2,
+    "elevation_gain": 424.0,
+    "id": "21297807469",
+    "moving_time": 5041.0,
+    "name": "Dabbling in hypothermia \ud83c\udf27\ufe0f",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-10T12:57:22Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
