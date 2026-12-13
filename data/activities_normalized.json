@@ -53441,5 +53441,70 @@
     "start_date_local": "2026-12-11T15:30:45Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 3894.8,
+    "elevation_gain": 73.0,
+    "id": "21321176463",
+    "moving_time": 905.0,
+    "name": "National XC relays - Cumbernauld",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-12T13:45:51Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 3420.8,
+    "elevation_gain": 71.0,
+    "id": "21321176575",
+    "moving_time": 1376.0,
+    "name": "Afternoon Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-12T14:05:34Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 1609.9,
+    "elevation_gain": 13.0,
+    "id": "21321177383",
+    "moving_time": 577.0,
+    "name": "Afternoon Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-12T14:59:21Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 2945.7,
+    "elevation_gain": 35.0,
+    "id": "21321177431",
+    "moving_time": 1034.0,
+    "name": "Lunch Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-12T12:01:27Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 1711.0,
+    "elevation_gain": 33.0,
+    "id": "21321177692",
+    "moving_time": 634.0,
+    "name": "Warmup/ course \ud83d\udc40",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-12T13:15:50Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
