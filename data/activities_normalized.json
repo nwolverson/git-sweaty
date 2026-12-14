@@ -53506,5 +53506,18 @@
     "start_date_local": "2026-12-12T13:15:50Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 45278.9,
+    "elevation_gain": 387.0,
+    "id": "21334639994",
+    "moving_time": 12962.0,
+    "name": "Assorted laps",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-13T13:43:00Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
