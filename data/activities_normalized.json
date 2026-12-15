@@ -53519,5 +53519,31 @@
     "start_date_local": "2026-12-13T13:43:00Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-14",
+    "distance": 11411.1,
+    "elevation_gain": 78.0,
+    "id": "21344132956",
+    "moving_time": 3511.0,
+    "name": "Lunch Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-14T12:25:12Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-14",
+    "distance": 8136.5,
+    "elevation_gain": 80.0,
+    "id": "21346056067",
+    "moving_time": 2686.0,
+    "name": "Mild night",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-14T19:03:49Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
