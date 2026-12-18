@@ -28881,6 +28881,13 @@
       "subtype": "Run",
       "type": "Run",
       "year": 2026
+    },
+    {
+      "date": "2026-12-17",
+      "hour": 18,
+      "subtype": "Run",
+      "type": "Run",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -57112,12 +57119,13 @@
         },
         "2026-12-17": {
           "activity_ids": [
-            "21379441985"
+            "21379441985",
+            "21381487304"
           ],
-          "count": 1,
-          "distance": 6744.6,
-          "elevation_gain": 34.0,
-          "moving_time": 2147.0
+          "count": 2,
+          "distance": 30296.199999999997,
+          "elevation_gain": 243.0,
+          "moving_time": 8783.0
         }
       },
       "TrailRun": {
@@ -57567,7 +57575,7 @@
       }
     }
   },
-  "generated_at": "2026-12-17T19:37:08.171516+00:00",
+  "generated_at": "2026-12-18T19:35:31.802859+00:00",
   "other_bucket": "OtherSports",
   "repo": "nwolverson/git-sweaty",
   "source": "strava",
