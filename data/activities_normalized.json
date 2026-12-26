@@ -53831,5 +53831,18 @@
     "start_date_local": "2026-12-25T17:29:04Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-26",
+    "distance": 16441.3,
+    "elevation_gain": 91.0,
+    "id": "21471268028",
+    "moving_time": 5038.0,
+    "name": "Porty parkrun \ud83d\udce6\ud83c\udf27\ufe0f\ud83c\udf27\ufe0f",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-26T09:02:25Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
