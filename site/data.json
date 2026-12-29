@@ -28993,6 +28993,41 @@
       "subtype": "Run",
       "type": "Run",
       "year": 2026
+    },
+    {
+      "date": "2026-12-27",
+      "hour": 19,
+      "subtype": "Run",
+      "type": "Run",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-28",
+      "hour": 6,
+      "subtype": "Ride",
+      "type": "Ride",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-28",
+      "hour": 9,
+      "subtype": "Ride",
+      "type": "Ride",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-28",
+      "hour": 10,
+      "subtype": "Run",
+      "type": "Run",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-28",
+      "hour": 10,
+      "subtype": "Ride",
+      "type": "Ride",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -54751,6 +54786,17 @@
           "distance": 19548.5,
           "elevation_gain": 95.0,
           "moving_time": 3465.0
+        },
+        "2026-12-28": {
+          "activity_ids": [
+            "21495202455",
+            "21495202474",
+            "21495209893"
+          ],
+          "count": 3,
+          "distance": 19541.1,
+          "elevation_gain": 184.0,
+          "moving_time": 3750.0
         }
       },
       "Run": {
@@ -57316,6 +57362,24 @@
           "distance": 16441.3,
           "elevation_gain": 91.0,
           "moving_time": 5038.0
+        },
+        "2026-12-27": {
+          "activity_ids": [
+            "21489951409"
+          ],
+          "count": 1,
+          "distance": 5652.3,
+          "elevation_gain": 44.0,
+          "moving_time": 1743.0
+        },
+        "2026-12-28": {
+          "activity_ids": [
+            "21495202504"
+          ],
+          "count": 1,
+          "distance": 9792.0,
+          "elevation_gain": 45.0,
+          "moving_time": 2031.0
         }
       },
       "TrailRun": {
@@ -57783,7 +57847,7 @@
       }
     }
   },
-  "generated_at": "2026-12-27T19:30:27.363438+00:00",
+  "generated_at": "2026-12-29T00:07:15.325560+00:00",
   "other_bucket": "OtherSports",
   "repo": "nwolverson/git-sweaty",
   "source": "strava",

@@ -53844,5 +53844,70 @@
     "start_date_local": "2026-12-26T09:02:25Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-27",
+    "distance": 5652.3,
+    "elevation_gain": 44.0,
+    "id": "21489951409",
+    "moving_time": 1743.0,
+    "name": "Evening Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-27T19:37:54Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 7948.8,
+    "elevation_gain": 76.0,
+    "id": "21495202455",
+    "moving_time": 1462.0,
+    "name": "Morning Ride",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-28T06:57:18Z",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 5887.4,
+    "elevation_gain": 50.0,
+    "id": "21495202474",
+    "moving_time": 1146.0,
+    "name": "Morning Ride",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-28T09:06:45Z",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 9792.0,
+    "elevation_gain": 45.0,
+    "id": "21495202504",
+    "moving_time": 2031.0,
+    "name": "Tilli 10k (34:47)",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-28T10:02:18Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 5704.9,
+    "elevation_gain": 58.0,
+    "id": "21495209893",
+    "moving_time": 1142.0,
+    "name": "Morning Ride",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-28T10:59:06Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
