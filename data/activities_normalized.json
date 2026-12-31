@@ -53935,5 +53935,18 @@
     "start_date_local": "2026-12-29T16:14:24Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-30",
+    "distance": 23428.0,
+    "elevation_gain": 394.0,
+    "id": "21520942728",
+    "moving_time": 7283.0,
+    "name": "Flip flop loops",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-30T09:57:48Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
