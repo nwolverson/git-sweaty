@@ -53948,5 +53948,31 @@
     "start_date_local": "2026-12-30T09:57:48Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 6735.2,
+    "elevation_gain": 24.0,
+    "id": "21537908063",
+    "moving_time": 2116.0,
+    "name": "Afternoon Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-31T17:32:15Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 19633.5,
+    "elevation_gain": 287.0,
+    "id": "21538320323",
+    "moving_time": 3035.0,
+    "name": "Zwift - WhatYumeziWe'reLost? in Makuri Islands",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-31T18:38:36Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
