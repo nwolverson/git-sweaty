@@ -53974,5 +53974,57 @@
     "start_date_local": "2026-12-31T18:38:36Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2027-01-01",
+    "distance": 19097.5,
+    "elevation_gain": 116.0,
+    "id": "21543435425",
+    "moving_time": 2899.0,
+    "name": "Morning Ride",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2027-01-01T08:18:53Z",
+    "type": "Ride",
+    "year": 2027
+  },
+  {
+    "date": "2027-01-01",
+    "distance": 9979.5,
+    "elevation_gain": 50.0,
+    "id": "21543439148",
+    "moving_time": 2773.0,
+    "name": "Meadowmill parkrun",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2027-01-01T09:15:59Z",
+    "type": "Run",
+    "year": 2027
+  },
+  {
+    "date": "2027-01-01",
+    "distance": 17380.5,
+    "elevation_gain": 42.0,
+    "id": "21543441051",
+    "moving_time": 2578.0,
+    "name": "Morning Ride",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2027-01-01T10:25:51Z",
+    "type": "Ride",
+    "year": 2027
+  },
+  {
+    "date": "2027-01-01",
+    "distance": 12084.8,
+    "elevation_gain": 81.0,
+    "id": "21548599282",
+    "moving_time": 3844.0,
+    "name": "Frosty",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2027-01-01T18:30:36Z",
+    "type": "Run",
+    "year": 2027
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:15:39.489123+00:00",
+  "generated_at": "2027-01-01T21:38:30.113779+00:00",
   "years": {
     "2014": {
       "Ride": {
@@ -28850,6 +28850,32 @@
           "distance": 2057.4,
           "elevation_gain": 6.0,
           "moving_time": 1285.0
+        }
+      }
+    },
+    "2027": {
+      "Ride": {
+        "2027-01-01": {
+          "activity_ids": [
+            "21543435425",
+            "21543441051"
+          ],
+          "count": 2,
+          "distance": 36478.0,
+          "elevation_gain": 158.0,
+          "moving_time": 5477.0
+        }
+      },
+      "Run": {
+        "2027-01-01": {
+          "activity_ids": [
+            "21543439148",
+            "21548599282"
+          ],
+          "count": 2,
+          "distance": 22064.3,
+          "elevation_gain": 131.0,
+          "moving_time": 6617.0
         }
       }
     }
